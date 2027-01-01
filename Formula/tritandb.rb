@@ -3,28 +3,28 @@
 class Tritandb < Formula
   desc "High-performance time-series database server (InfluxDB, Prometheus, SQL)"
   homepage "https://tritandb.com"
-  version "0.2.5"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/eugenesiow/tritandb-kt/releases/download/v0.2.5/tritan-server-aarch64-apple-darwin.tar.xz"
-      sha256 "5ab847ad4e1fc94e27ac56f46ecb75ad70ec9f2d83fadf50a5664a128551084f"
+      url "https://github.com/eugenesiow/tritandb-kt/releases/download/v0.3.0/tritan-server-aarch64-apple-darwin.tar.xz"
+      sha256 "f9973dd1fa24637a1e6f5878c97be76fad2dda4a1b94893b8e2405e5229c68a7"
     end
     on_intel do
-      url "https://github.com/eugenesiow/tritandb-kt/releases/download/v0.2.5/tritan-server-x86_64-apple-darwin.tar.xz"
-      sha256 "78ab7f123e8a592183006ac3de8c9bbd5810f047205da1b8347aa15e9382a617"
+      url "https://github.com/eugenesiow/tritandb-kt/releases/download/v0.3.0/tritan-server-x86_64-apple-darwin.tar.xz"
+      sha256 "06e26d6fd8d410794a1fa2edb7105ebade766786a1664387db06628a0146cb14"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/eugenesiow/tritandb-kt/releases/download/v0.2.5/tritan-server-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "bb614accf53bb0e189dcfb16b18f7f1cb6b3f4222910a2357479cb44afcf6532"
+      url "https://github.com/eugenesiow/tritandb-kt/releases/download/v0.3.0/tritan-server-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "c362cdf08efb52106cc6e5fcc28d6b3aebb67dd285cda3bb81e82101826caf51"
     end
     on_intel do
-      url "https://github.com/eugenesiow/tritandb-kt/releases/download/v0.2.5/tritan-server-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "8c80a1f1e0912440c2d85253281e9a58b4b9c7d201098e9234a72942f576e172"
+      url "https://github.com/eugenesiow/tritandb-kt/releases/download/v0.3.0/tritan-server-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "105a5b29f6d020f52d0458504952aa2e551d8473522457c792278ca6bc70697f"
     end
   end
 
